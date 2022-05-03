@@ -1,1 +1,13 @@
-Welcome to the e2e_testing_assignment wiki!
+# Análisis y comentarios sobre herramientas
+
+## Playwright
+
+### Pro
+
+### Contra
+
+## Kraken
+
+### Pro
+
+### Contra
