@@ -9,6 +9,7 @@
 - Su lenguaje robusto, da gran facilidad para escribir las pruebas, permitiendo detallar bastante cada una de ellas.
 - Permite realizar DEBUG con puntos de depuración, que adicional, resalta el elemento en el navegador, mostrando visualmente en que parte de la prueba se encuentra.
 - Tiene un conjunto amplio de comandos para la ejecución de las pruebas, en donde se destacan: Ejecutar un solo archivo de prueba, un conjunto de pruebas o todas las pruebas; ejecutar las pruebas por el título de la misma; ejecutar la prueba en navegadores encabezados; configurar la prueba en un navegador específico; habilitar o deshabilitar las pruebas en paralelo.
+- Tiene una amplia documentación.
 
 ### Contra
 
