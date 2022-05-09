@@ -10,8 +10,18 @@
 - Permite realizar DEBUG con puntos de depuración, que adicional, resalta el elemento en el navegador, mostrando visualmente en que parte de la prueba se encuentra.
 - Tiene un conjunto amplio de comandos para la ejecución de las pruebas, en donde se destacan: Ejecutar un solo archivo de prueba, un conjunto de pruebas o todas las pruebas; ejecutar las pruebas por el título de la misma; ejecutar la prueba en navegadores encabezados; configurar la prueba en un navegador específico; habilitar o deshabilitar las pruebas en paralelo.
 - Tiene una amplia documentación.
+- Funciona para hacer testing E2E tanto para aplicaciones web, como aplicaciones móviles
+- Escritura de test con gherkins, lo que facilita la escritura de pruebas en "lenguaje natural"
+- Generación dinámica de reportes e informativo
+- Herramienta multiplataforma
+- Soporte integrado con signaling, monkeys y parameters
 
 ### Contra
+
+- Poca portabilidad y difícil instalación
+- Alto consumo de memoria
+- Necesidad de extensión
+- No soporta la extensión de la herramienta en otro lenguaje de programación
 
 ## Kraken
 
