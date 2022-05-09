@@ -18,3 +18,5 @@
 ### Pro
 
 ### Contra
+
+- Su instalación se hace demasiado compleja y los tutoriales no aportan mucho al proceso.
