@@ -15,3 +15,7 @@ Consulte el sidebar y los item de abajo para ver los comentarios de las herramie
 ## Week 6
 
 ### [Visual Regression Testing](VRT)
+
+## Week 7
+
+### [Data Validation Testing](DV)
