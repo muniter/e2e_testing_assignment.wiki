@@ -8,7 +8,7 @@ Con el objetivo de seguir lo aprendido, y el consejo "_si de forma automatizada 
 
 #### Diseño
 
-Parte de la generación de los datos a partir de un esquema, pero un esquema ajustado para cumplir nuestras necesidades.
+Parte de la generación de los datos a partir de un esquema, todos los esquemas están definidos en el objeto [scenarios][scenarios]. Cada esquema está ajustado para cumplir las necesidades del escenario.
 
 Un ejemplo de un esquema de un escenario, Nombre de máxima longitud en el formulario crear miembro:
 
@@ -26,7 +26,7 @@ Scenarios = {
 
 Esto especifica el título que tendrá el nombre de la prueba, el modelo (formulario) que va a ser probado, el resultado de evaluar el oráculo de la prueba, y data donde describimos el esquema de los datos. En este caso un nombre de 191 caracteres. Todos los escenarios específicos de datos se encuentran en el objeto
 
-Para generar los datos este esquema pasa a una [función que da opciones por defecto][default options] y llama la [función generadora correspondiente][field generator] esta, estas en la mayoría de los casos llaman a otra [función generadora][string generator] que se encarga de que el string cumpla con las características esperadas.
+Para generar los datos este esquema se pasa el identificador `maxlongname` a la función [getData][getData], esta por su parte los pasa a una [función que da opciones por defecto][default options] y llama la [función generadora correspondiente][field generator] esta, estas en la mayoría de los casos llaman a otra [función generadora][string generator] que se encarga de que el string cumpla con las características esperadas.
 
 De esta forma es generado los datos usando a [**faker.js**][faker.js] parametrizado para **contar con oráculo definido**.
 
@@ -220,30 +220,30 @@ Leyenda:
 
 <!-- Links -->
 
-[1]: https://github.com/muniter/e2e_testing_assignment/blob/4e66497b278faef6c41165f8946849eccfde141f/e2e-playwright/util/dataGenerator.ts#L55
-[2]: https://github.com/muniter/e2e_testing_assignment/blob/4e66497b278faef6c41165f8946849eccfde141f/e2e-playwright/tests/data.spec.ts#L68
-[3.1]: https://github.com/muniter/e2e_testing_assignment/blob/4e66497b278faef6c41165f8946849eccfde141f/e2e-playwright/tests/data.spec.ts#L70
-[3.2]: https://github.com/muniter/e2e_testing_assignment/blob/4e66497b278faef6c41165f8946849eccfde141f/e2e-playwright/tests/data.spec.ts#L20
+[1]: https://github.com/muniter/e2e_testing_assignment/blob/main/e2e-playwright/util/dataGenerator.ts#L55
+[2]: https://github.com/muniter/e2e_testing_assignment/blob/main/e2e-playwright/tests/data.spec.ts#L68
+[3.1]: https://github.com/muniter/e2e_testing_assignment/blob/main/e2e-playwright/tests/data.spec.ts#L70
+[3.2]: https://github.com/muniter/e2e_testing_assignment/blob/main/e2e-playwright/tests/data.spec.ts#L20
 [data.spec.ts]: https://github.com/muniter/e2e_testing_assignment/blob/dev-datagen/e2e-playwright/tests/data.spec.ts
-[default options]: https://github.com/muniter/e2e_testing_assignment/blob/878400480e06f78f4b1f5f61ca0076157960b573/e2e-playwright/util/dataGenerator.ts#L583
+[default options]: https://github.com/muniter/e2e_testing_assignment/blob/main/e2e-playwright/util/dataGenerator.ts#L583
 [faker.js]: https://github.com/faker-js/faker
-[field generator]: https://github.com/muniter/e2e_testing_assignment/blob/4e66497b278faef6c41165f8946849eccfde141f/e2e-playwright/util/dataGenerator.ts#L585
-[gen dynamic]: https://github.com/muniter/e2e_testing_assignment/blob/4e66497b278faef6c41165f8946849eccfde141f/e2e-playwright/util/dataGenerator.ts#L819
-[generatePool]: https://github.com/muniter/e2e_testing_assignment/blob/4e66497b278faef6c41165f8946849eccfde141f/e2e-playwright/util/dataGenerator.ts#L848
-[getData]: https://github.com/muniter/e2e_testing_assignment/blob/4e66497b278faef6c41165f8946849eccfde141f/e2e-playwright/util/dataGenerator.ts#L570
-[getDataCall]: https://github.com/muniter/e2e_testing_assignment/blob/4e66497b278faef6c41165f8946849eccfde141f/e2e-playwright/tests/data.spec.ts#L29
-[load apriori]: https://github.com/muniter/e2e_testing_assignment/blob/4e66497b278faef6c41165f8946849eccfde141f/e2e-playwright/util/dataGenerator.ts#L812
-[pool size]: https://github.com/muniter/e2e_testing_assignment/blob/4e66497b278faef6c41165f8946849eccfde141f/e2e-playwright/util/dataGenerator.ts#L7
-[pool.json]: https://github.com/muniter/e2e_testing_assignment/blob/4e66497b278faef6c41165f8946849eccfde141f/pool.json#L1
+[field generator]: https://github.com/muniter/e2e_testing_assignment/blob/main/e2e-playwright/util/dataGenerator.ts#L585
+[gen dynamic]: https://github.com/muniter/e2e_testing_assignment/blob/main/e2e-playwright/util/dataGenerator.ts#L819
+[generatePool]: https://github.com/muniter/e2e_testing_assignment/blob/main/e2e-playwright/util/dataGenerator.ts#L848
+[getData]: https://github.com/muniter/e2e_testing_assignment/blob/main/e2e-playwright/util/dataGenerator.ts#L570
+[getDataCall]: https://github.com/muniter/e2e_testing_assignment/blob/main/e2e-playwright/tests/data.spec.ts#L29
+[load apriori]: https://github.com/muniter/e2e_testing_assignment/blob/main/e2e-playwright/util/dataGenerator.ts#L812
+[pool size]: https://github.com/muniter/e2e_testing_assignment/blob/main/e2e-playwright/util/dataGenerator.ts#L7
+[pool.json]: https://github.com/muniter/e2e_testing_assignment/blob/main/pool.json#L1
 [pw parametrize]: https://playwright.dev/docs/test-parameterize
-[scenario name]: https://github.com/muniter/e2e_testing_assignment/blob/878400480e06f78f4b1f5f61ca0076157960b573/e2e-playwright/util/util.ts#L47
-[scenarios]: https://github.com/muniter/e2e_testing_assignment/blob/878400480e06f78f4b1f5f61ca0076157960b573/e2e-playwright/util/dataGenerator.ts#L55
-[string generator]: https://github.com/muniter/e2e_testing_assignment/blob/4e66497b278faef6c41165f8946849eccfde141f/e2e-playwright/util/dataGenerator.ts#L746
-[wirte pool.json]: https://github.com/muniter/e2e_testing_assignment/blob/4e66497b278faef6c41165f8946849eccfde141f/e2e-playwright/util/dataGenerator.ts#L865
-[seed]: https://github.com/muniter/e2e_testing_assignment/blob/4e66497b278faef6c41165f8946849eccfde141f/e2e-playwright/util/dataGenerator.ts#L871
-[scneario name assign]: https://github.com/muniter/e2e_testing_assignment/blob/4e66497b278faef6c41165f8946849eccfde141f/e2e-playwright/tests/data.spec.ts#L72
-[runScenario]: https://github.com/muniter/e2e_testing_assignment/blob/4e66497b278faef6c41165f8946849eccfde141f/e2e-playwright/tests/data.spec.ts#L25
-[Cookie]: https://github.com/muniter/e2e_testing_assignment/blob/4e66497b278faef6c41165f8946849eccfde141f/e2e-playwright/tests/data.spec.ts#L29
-[modelos]: https://github.com/muniter/e2e_testing_assignment/blob/4e66497b278faef6c41165f8946849eccfde141f/e2e-playwright/util/dataGenerator.ts#L15
-[watchdog]: https://github.com/muniter/e2e_testing_assignment/blob/4e66497b278faef6c41165f8946849eccfde141f/e2e-playwright/page/TagPage.ts#L65
-[oracle_compare]: https://github.com/muniter/e2e_testing_assignment/blob/4e66497b278faef6c41165f8946849eccfde141f/e2e-playwright/tests/data.spec.ts#L63
+[scenario name]: https://github.com/muniter/e2e_testing_assignment/blob/main/e2e-playwright/util/util.ts#L47
+[scenarios]: https://github.com/muniter/e2e_testing_assignment/blob/main/e2e-playwright/util/dataGenerator.ts#L55
+[string generator]: https://github.com/muniter/e2e_testing_assignment/blob/main/e2e-playwright/util/dataGenerator.ts#L746
+[wirte pool.json]: https://github.com/muniter/e2e_testing_assignment/blob/main/e2e-playwright/util/dataGenerator.ts#L865
+[seed]: https://github.com/muniter/e2e_testing_assignment/blob/main/e2e-playwright/util/dataGenerator.ts#L871
+[scneario name assign]: https://github.com/muniter/e2e_testing_assignment/blob/main/e2e-playwright/tests/data.spec.ts#L72
+[runScenario]: https://github.com/muniter/e2e_testing_assignment/blob/main/e2e-playwright/tests/data.spec.ts#L25
+[Cookie]: https://github.com/muniter/e2e_testing_assignment/blob/main/e2e-playwright/tests/data.spec.ts#L29
+[modelos]: https://github.com/muniter/e2e_testing_assignment/blob/main/e2e-playwright/util/dataGenerator.ts#L15
+[watchdog]: https://github.com/muniter/e2e_testing_assignment/blob/main/e2e-playwright/page/TagPage.ts#L65
+[oracle_compare]: https://github.com/muniter/e2e_testing_assignment/blob/main/e2e-playwright/tests/data.spec.ts#L63
