@@ -178,7 +178,7 @@ Leyenda:
 | 74.   | Pw   | random      | Tag: Facebook title over frontier (301 vs 300) (-)                                   |
 | 75.   | Pw   | apriori     | Tag: Facebook description less than frontier (499 vs 500) (+)                        |
 | 76.   | Pw   | dynamic     | Tag: Facebook description in frontier (500 vs 500) (+)                               |
-| 77.   | Pw   | random      | Tag: Facebook description in frontier (501 vs 500) (-)                               |
+| 77.   | Pw   | random      | Tag: Facebook description over frontier (501 vs 500) (-)                             |
 
 **Escenarios semanas anteriores mitad playwright, mitad kraken**. Todos estos escenarios utilizan datos del pool random, con [faker.js][faker.js]
 
